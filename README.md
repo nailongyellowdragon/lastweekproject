@@ -53,13 +53,3 @@ flask --app app run
 ```
 
 Fill in `.env` before starting the app, then open http://localhost:5000.
-
-## Run it with Docker
-
-```
-docker build -t myflaskapp .
-docker run -p 8000:8000 --env-file .env myflaskapp
-```
-
-In the container, `localhost` is the container itself, so use the External
-Database URL or `host.docker.internal` in `.env`.
