@@ -1,10 +1,10 @@
-# myflaskapp
+# lastweekproject
 
 Hotel booking page made with Flask and PostgreSQL, for the Web App Design
 deployment lab. The page lists the bookings in the `"BookOrder"` table and has
 a form to add a new one.
 
-**Live URL:** (add the onrender.com URL here)
+**Live URL:** https://lastweekproject.onrender.com
 
 ## Deployment
 
